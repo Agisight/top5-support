@@ -46,6 +46,29 @@
   li { margin-bottom: 6px; }
   footer { text-align: center; margin-top: 40px; font-size: 13px; }
 
+  /* Screenshot gallery */
+  .shots {
+    display: flex; gap: 18px; overflow-x: auto; padding: 6px 2px 18px;
+    margin-bottom: 8px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .shots::-webkit-scrollbar { height: 0; }
+  .shot { flex: 0 0 auto; width: 200px; scroll-snap-align: center; text-align: center; }
+  .shot img {
+    width: 200px; border-radius: 24px; display: block;
+    box-shadow: 0 12px 30px rgba(0,0,0,.18);
+    border: 1px solid rgba(0,0,0,.06);
+  }
+  .shot p { font-size: 13px; font-weight: 600; margin: 12px 4px 0; color: #6e6e73; }
+  @media (prefers-color-scheme: dark) {
+    .shot img { border-color: rgba(255,255,255,.08); box-shadow: 0 12px 30px rgba(0,0,0,.5); }
+    .shot p { color: #98989f; }
+  }
+  @media (min-width: 760px) {
+    .shots { justify-content: center; overflow-x: visible; flex-wrap: wrap; }
+  }
+
   /* Language switch */
   .switch {
     display: inline-flex; gap: 4px; padding: 4px;
@@ -82,6 +105,26 @@
       <button type="button" data-set="ru">RU</button>
     </div>
   </header>
+
+  <!-- SCREENSHOTS -->
+  <div class="shots">
+    <figure class="shot">
+      <img src="shot-modes.jpg" alt="Choose a mode" loading="lazy">
+      <p data-lang="en">Pick a mode</p><p data-lang="ru">Выбор режима</p>
+    </figure>
+    <figure class="shot">
+      <img src="shot-editor.jpg" alt="Editor with live preview" loading="lazy">
+      <p data-lang="en">Live preview</p><p data-lang="ru">Живой предпросмотр</p>
+    </figure>
+    <figure class="shot">
+      <img src="shot-result.jpg" alt="Countdown leaderboard" loading="lazy">
+      <p data-lang="en">Countdown reveal</p><p data-lang="ru">Обратный отсчёт</p>
+    </figure>
+    <figure class="shot">
+      <img src="shot-crop.jpg" alt="Drag and pinch to crop" loading="lazy">
+      <p data-lang="en">Drag &amp; pinch to crop</p><p data-lang="ru">Кроп жестами</p>
+    </figure>
+  </div>
 
   <!-- SUPPORT -->
   <section class="card">
