@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Top5 – Ranking Video Maker · Support &amp; Privacy</title>
+<meta name="description" content="Create polished Top-5 ranking and commentary videos on iPhone and iPad — privately, offline, and without an account.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Top5 – Ranking Video Maker">
+<meta property="og:description" content="Create polished Top-5 ranking and commentary videos — privately, offline, and without an account.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Top5 – Ranking Video Maker">
+<meta name="twitter:description" content="Create polished Top-5 ranking and commentary videos — privately, offline, and without an account.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
 <style>
@@ -35,6 +42,8 @@
   }
   h1 { font-size: 28px; margin: 0 0 4px; }
   h2 { font-size: 20px; margin: 0 0 12px; }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  p { margin-top: 0; }
   .muted { color: #6e6e73; }
   .card {
     background: #fff; border-radius: 18px; padding: 24px 28px;
@@ -42,6 +51,20 @@
   }
   a { color: #007aff; text-decoration: none; }
   a:hover { text-decoration: underline; }
+  .store-button {
+    display: inline-flex; align-items: center; gap: 10px; margin-top: 8px;
+    padding: 11px 18px; border-radius: 13px; background: #111; color: #fff !important;
+    font-weight: 700; line-height: 1.2; box-shadow: 0 8px 20px rgba(0,0,0,.16);
+  }
+  .store-button:hover { color: #fff !important; text-decoration: none; transform: translateY(-1px); }
+  .store-mark { font-size: 22px; line-height: 1; }
+  .intro { text-align: center; }
+  .intro > div > p { max-width: 560px; margin-left: auto; margin-right: auto; }
+  .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+  .feature { border-radius: 14px; padding: 16px; text-align: left; background: #f2f2f7; }
+  .feature p { margin: 0; font-size: 14px; color: #6e6e73; }
+  .facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+  .fact { padding: 6px 10px; border-radius: 999px; background: #e9e9ee; font-size: 13px; font-weight: 600; }
   ul { padding-left: 20px; }
   li { margin-bottom: 6px; }
   footer { text-align: center; margin-top: 40px; font-size: 13px; }
@@ -64,9 +87,16 @@
   @media (prefers-color-scheme: dark) {
     .shot img { border-color: rgba(255,255,255,.08); box-shadow: 0 12px 30px rgba(0,0,0,.5); }
     .shot p { color: #98989f; }
+    .feature { background: #2c2c2e; }
+    .feature p { color: #aeaeb2; }
+    .fact { background: #2c2c2e; }
   }
   @media (min-width: 760px) {
     .shots { justify-content: center; overflow-x: visible; flex-wrap: wrap; }
+  }
+  @media (max-width: 520px) {
+    .feature-grid { grid-template-columns: 1fr; }
+    .card { padding: 22px 20px; }
   }
 
   /* Language switch */
@@ -105,6 +135,38 @@
       <button type="button" data-set="ru">RU</button>
     </div>
   </header>
+
+  <!-- APP OVERVIEW -->
+  <section class="card intro">
+    <div data-lang="en">
+      <h2>Turn clips into a Top-5 video in minutes</h2>
+      <p>Build vertical ranking videos with animated leaderboards, or add bold captions to a single clip. Everything is rendered locally on your device.</p>
+      <a class="store-button" href="https://apps.apple.com/us/app/top5-ranking-video-maker/id6782754575" target="_blank" rel="noopener noreferrer" aria-label="Download Top5 on the App Store">
+        <span class="store-mark" aria-hidden="true"></span><span>Download on the App Store</span>
+      </a>
+      <div class="feature-grid">
+        <article class="feature"><h3>🏆 Ranking mode</h3><p>Combine up to five clips, reorder ranks, add titles, icons and colors, then reveal the countdown from 5 to 1.</p></article>
+        <article class="feature"><h3>💬 Commentary mode</h3><p>Add a punchy caption to a vertical video and style its font, size, colors, outline, background and position.</p></article>
+        <article class="feature"><h3>🎬 Made for vertical video</h3><p>Drag and pinch to frame each clip, preview the result live and export a crisp 1080 × 1920 MP4.</p></article>
+        <article class="feature"><h3>🔒 Private by design</h3><p>No account, analytics, ads or uploads. Your footage stays on your device and the app works fully offline.</p></article>
+      </div>
+      <div class="facts" aria-label="App requirements"><span class="fact">Free</span><span class="fact">iPhone &amp; iPad</span><span class="fact">iOS 16+</span><span class="fact">English</span></div>
+    </div>
+    <div data-lang="ru">
+      <h2>Соберите Top-5 видео за несколько минут</h2>
+      <p>Создавайте вертикальные рейтинги с анимированной таблицей лидеров или добавляйте яркие подписи к одному ролику. Всё обрабатывается прямо на устройстве.</p>
+      <a class="store-button" href="https://apps.apple.com/us/app/top5-ranking-video-maker/id6782754575" target="_blank" rel="noopener noreferrer" aria-label="Скачать Top5 в App Store">
+        <span class="store-mark" aria-hidden="true"></span><span>Скачать в App Store</span>
+      </a>
+      <div class="feature-grid">
+        <article class="feature"><h3>🏆 Режим рейтинга</h3><p>Объедините до пяти клипов, расставьте места, добавьте названия, иконки и цвета, а затем покажите отсчёт от 5 к 1.</p></article>
+        <article class="feature"><h3>💬 Режим комментария</h3><p>Добавьте заметную подпись к вертикальному видео и настройте шрифт, размер, цвета, обводку, фон и положение.</p></article>
+        <article class="feature"><h3>🎬 Для вертикального видео</h3><p>Кадрируйте жестами, сразу смотрите результат и экспортируйте чёткое MP4-видео 1080 × 1920.</p></article>
+        <article class="feature"><h3>🔒 Приватность по умолчанию</h3><p>Без аккаунта, аналитики, рекламы и загрузки в облако. Видео остаются на устройстве, приложение работает офлайн.</p></article>
+      </div>
+      <div class="facts" aria-label="Требования приложения"><span class="fact">Бесплатно</span><span class="fact">iPhone и iPad</span><span class="fact">iOS 16+</span><span class="fact">Английский</span></div>
+    </div>
+  </section>
 
   <!-- SCREENSHOTS -->
   <div class="shots">
